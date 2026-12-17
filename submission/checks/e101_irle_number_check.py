@@ -275,7 +275,6 @@ LEDGER = [
      "with probability %s and %s in the first comparison and %s and %s in the second" % tuple(
          num(k, 1) for k in ("rim.M1.large", "rim.M1.small", "rim.M2.large", "rim.M2.small"))),
     ("The control technologies fell too, by 19.8 percent", "by %s percent" % absn("lv.ct.change")),
-    ("lowered the rate by 19.6 to 31.9 percent", "by %.1f to %.1f percent" % (min(d_abs), max(d_abs))),
     ("the single figure of 22.6 and 24.9 percent", "%s and %s percent" % (absn("oa.peg.large"), absn("oa.peg.small"))),
     ("between 0.92 and 1.08 on an eight-quarter pre-period and between 0.65 and 0.90 on the full record from 2012",
      "between %s and %s on an eight-quarter pre-period and between %s and %s on" % (bds("hd.paperwin", CONSTR) + bds("hd.fullwin", CONSTR))),
@@ -676,15 +675,15 @@ LEDGER += [("no single subclass moves the estimate by more than 1.2 points", "mo
 def tp_sections():
     out, cur = {}, None
     for line in txt("e101_check3", "temporal_placebo_summary.txt").splitlines():
-        m = re.match(r"(annual|rolling \(every month|rolling, spans clear of every ledger action).*: (\d+) dates", line)
+        m = re.match(r"(annual|rolling \(every month|rolling, spans clear of agency actions|rolling, spans clear of every ledger action).*: (\d+) dates", line)
         if m:
-            cur = {"annual": "annual", "rolling (every month": "all"}.get(m.group(1), "clear"); out[cur] = {"n": m.group(2)}; continue
+            cur = {"annual": "annual", "rolling (every month": "all", "rolling, spans clear of agency actions": "agency"}.get(m.group(1), "clear"); out[cur] = {"n": m.group(2)}; continue
         m = re.match(r"\s+(M[12]) (large|small) actual \S+\s+placebo min \S+ max \S+\s+largest \|placebo\| ([\d.]+)%\s+dates with \|placebo\| >= \|actual\| (\d+) of (\d+)\s+p = ([\d.]+)", line)
         if m and cur:
             out[cur][(m.group(1), m.group(2))] = (m.group(3), m.group(4), m.group(6))
     return out
 TP = tp_sections()
-assert TP["all"]["n"] == "103" and TP["clear"]["n"] == "48", TP.keys()
+assert TP["all"]["n"] == "103" and TP["agency"]["n"] == "48" and TP["clear"]["n"] == "25", TP.keys()
 TPC = rows("e101_check3", "temporal_placebo.csv")
 _tp_big = max(TPC, key=lambda r: abs(float(r["M2_small"])))
 _tp_big_pct = "%+.1f" % (100 * (math.exp(float(_tp_big["M2_small"])) - 1))
@@ -718,17 +717,19 @@ LEDGER += [
      if all(_tpv("all", "M1", e)[1] == "0" for e in ("large", "small")) else "FAILS"),
     ("The same comparison centered on each of 103 other months from 2012 through 2021 never moves as far in the first specification",
      "each of %s other months" % TP["all"]["n"] if all(_tpv("all", "M1", e)[1] == "0" for e in ("large", "small")) else "FAILS"),
-    ("under relative magnitudes it breaks down at 0.48 in the paper's specification and 0.43 within filing cohorts",
+    ("the monthly step breaks down at 0.48 in the paper's specification and 0.43 within filing cohorts",
      "breaks down at %s in the paper's specification and %s within" % (_hm("m1", "breakdown"), _hm("m2", "breakdown"))),
     ("where the largest placebo step is 11.1 percent for large entities and 15.7 percent for small, so the guidance ranks first of 104 dates (p = 0.010)",
      "step is %s percent for large entities and %s percent for small, so the guidance ranks first of %d dates (p = %s)" % (
          _tpv("all", "M1", "large")[0], _tpv("all", "M1", "small")[0], int(TP["all"]["n"]) + 1, _tpv("all", "M1", "large")[2])),
-    ("as it does among the 48 dates whose spans avoid every action in the ledger (p = 0.020)",
-     "among the %s dates whose spans avoid every action in the ledger (p = %s)" % (TP["clear"]["n"], _tpv("clear", "M1", "large")[2])
-     if all(_tpv("clear", "M1", e)[1] == "0" for e in ("large", "small")) else "FAILS"),
+    ("as it does among the 48 dates whose spans avoid every agency action of the ledger (p = 0.020) and the 25 that also avoid every court decision (p = 0.038)",
+     "among the %s dates whose spans avoid every agency action of the ledger (p = %s) and the %s that also avoid every court decision (p = %s)" % (
+         TP["agency"]["n"], _tpv("agency", "M1", "large")[2], TP["clear"]["n"], _tpv("clear", "M1", "large")[2])
+     if all(_tpv(k, "M1", e)[1] == "0" for k in ("agency", "clear") for e in ("large", "small")) else "FAILS"),
     ("no other January moves more than 7.1 percent for large entities or 8.7 percent for small",
      "more than %s percent for large entities or %s percent for small" % (_tpv("annual", "M1", "large")[0], _tpv("annual", "M1", "small")[0])
      if TP["annual"]["n"] == "8" else "FAILS"),
+    ("the eight January dates cannot fall below 0.111", "cannot fall below %.3f" % (1 / (1 + int(TP["annual"]["n"])))),
     ("Within filing cohorts one date, June 2019, moves further than the small-entity step, by +26.8 percent",
      "one date, %s %s, moves further than the small-entity step, by %s percent" % (_month[_tp_big["date"][5:]], _tp_big["date"][:4], _tp_big_pct)
      if _tpv("all", "M2", "small")[1] == "1" else "FAILS"),
@@ -751,7 +752,7 @@ LEDGER += [
     (_row("Monthly step, small entities", R["rim.M1.small"].split(",")[0], R["rim.M2.small"].split(",")[0]),
      _row("Monthly step, small entities", R["rim.M1.small"].split(",")[0], R["rim.M2.small"].split(",")[0])),
 ]
-for _sec, _lab in (("annual", "8 January dates"), ("all", "103 dates"), ("clear", "48 dates clear of the ledger")):
+for _sec, _lab in (("annual", "8 January dates"), ("all", "103 dates"), ("agency", "48 dates clear of agency actions"), ("clear", "25 dates clear of every ledger action")):
     for _e in ("large", "small"):
         _r = _row("Largest placebo step, %s, %s entities" % (_lab, _e), _tpcell(_sec, "M1", _e), _tpcell(_sec, "M2", _e))
         LEDGER.append((_r, _r))
@@ -763,6 +764,7 @@ for _lab, _a, _b in (("Sensitivity target, February to May 2019", pct(_hm("m1", 
                      ("Smoothness: interval at the benchmark", _cb(_sd("m1", "lb_pct_bench"), _sd("m1", "ub_pct_bench")), _cb(_sd("m2", "lb_pct_bench"), _sd("m2", "ub_pct_bench")))):
     _r = _row(_lab, _a, _b); LEDGER.append((_r, _r))
 EXEMPT += [r"O'Brien 2026[ab]", r"U\.S\. Patent \d,\d{3},\d{3}"]
+EXEMPT += [r"version 1\.0\.0 \(https://doi\.org/10\.5281/zenodo\.25319796\)"]  # the deposit (edit set H)
 _sd = _ilu_spec = None
 
 import importlib.util as _ilu
@@ -827,6 +829,8 @@ def main(argv):
             continue
         if not 3 <= nsent(p) <= 5:
             long_short += 1
+            if "--show" in argv:
+                print("PARAGRAPH %d sentences: %s..." % (nsent(p), p[:150]))
     notes.append("paragraphs outside 3 to 5 sentences, abstract, declarations and references aside: %d" % long_short)
     print("words: %d   registry: %d   ledger: %d" % (len(re.findall(r"\S+", s)), len(R), len(LEDGER)))
     for n in notes:

@@ -31,10 +31,20 @@ DESIGN DECISIONS (locked)
 Outputs: e101_incumbent_estimates.csv (event x cohort x arm x entity ATT matrix),
 e101_incumbent_eventstudy.csv, and e101_honestdid_incumbent/ (betahat + sigma).
 
+Added 2026-12-17 (outside review R3, replication deposit): --export-cells runs only the
+two passes over the enriched files and writes the aggregated cohort panel,
+e101_incumbent_cells.csv.gz (event x cohort x subclass x group x entity x quarter
+counts), which holds no application-level data. --from-cells reads that panel instead
+of the enriched files, estimates, and stops unless every estimate equals the recorded
+e101_incumbent_estimates.csv to 1e-6 in log points; it then rewrites the outputs. So
+the cohort estimates regenerate from the deposit without the raw files.
+
 Usage
 -----
     python e101_04_incumbent.py --selftest
     python e101_04_incumbent.py --build [--threshold 4 --until 2024-12]
+    python e101_04_incumbent.py --export-cells [--threshold 4 --until 2024-12]
+    python e101_04_incumbent.py --from-cells
 """
 from __future__ import annotations
 
@@ -58,6 +68,7 @@ AFFECTED_JSON = "e101_affected_cpc.json"
 DROP_SERIES = {"29", "60", "61", "62", "63", "90", "91", "92", "93", "94", "95", "96"}
 HD_DIR = "e101_honestdid_incumbent"
 OUT_EST = "e101_incumbent_estimates.csv"
+OUT_CELLS = "e101_incumbent_cells.csv.gz"
 OUT_ES = "e101_incumbent_eventstudy.csv"
 
 ARMS = ["software", "business_method", "life_science", "other_affected"]
@@ -101,7 +112,10 @@ def is_utility_nonprov(app_num: str) -> bool:
 
 
 def load_group_map(data_dir):
-    with open(os.path.join(data_dir, AFFECTED_JSON), encoding="utf-8") as fh:
+    path = os.path.join(data_dir, AFFECTED_JSON)
+    if not os.path.exists(path):  # the taxonomy is committed beside this script
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), AFFECTED_JSON)
+    with open(path, encoding="utf-8") as fh:
         d = json.load(fh)
     gm = {}
     for key in ("software", "business_method", "life_science", "other_affected"):
@@ -277,6 +291,47 @@ def _export_hd(model, terms, rels, date, arm, cohort, hd):
 # driver
 # ==========================================================================
 
+def export_cells(data_dir, threshold, until):
+    files = sorted(glob.glob(os.path.join(data_dir, ENRICHED_GLOB)))
+    if not files:
+        log(f"no enriched files ({ENRICHED_GLOB})"); return 1
+    gm = load_group_map(data_dir)
+    until_q = ev_qindex(until) if until else None
+    hist = pass1_assignee_history(files)
+    df = cells_to_df(pass2_cells(files, hist, gm, threshold, until_q))
+    df = df.sort_values(["event", "cohort", "subclass", "entity_size", "q"])
+    df.to_csv(os.path.join(data_dir, OUT_CELLS), index=False, compression="gzip")
+    log(f"wrote {OUT_CELLS}: {len(df):,} cells, {int(df.n.sum()):,} application-subclass counts")
+    return 0
+
+
+def from_cells(data_dir, threshold):
+    df = pd.read_csv(os.path.join(data_dir, OUT_CELLS), dtype={"subclass": str, "group": str, "entity_size": str, "event": str, "cohort": str})
+    rec = pd.read_csv(os.path.join(data_dir, OUT_EST))
+    import tempfile
+    tmp = tempfile.mkdtemp()
+    for f in (AFFECTED_JSON,):
+        if os.path.exists(os.path.join(data_dir, f)):
+            import shutil; shutil.copy(os.path.join(data_dir, f), tmp)
+    est_rows, es_rows = estimate(df, tmp, threshold)
+    new = pd.DataFrame(est_rows)
+    key = [c for c in ("event", "cohort", "arm", "entity") if c in rec.columns]
+    m = rec.merge(new, on=key, suffixes=("_rec", "_new"))
+    if len(m) != len(rec) or len(m) != len(new):
+        sys.exit(f"GATE FAIL: {len(rec)} recorded estimates, {len(new)} new, {len(m)} matched")
+    d = (m["coef_rec"] - m["coef_new"]).abs().max() if "coef_rec" in m else (m["att_pct_rec"] - m["att_pct_new"]).abs().max()
+    if not d <= 1e-6 * (100 if "coef_rec" not in m else 1):
+        sys.exit(f"GATE FAIL: largest difference from the recorded estimates {d}")
+    log(f"GATE PASS: {len(m)} estimates reproduce {OUT_EST} (largest difference {d:.2e})")
+    import shutil
+    pd.DataFrame(est_rows).to_csv(os.path.join(data_dir, OUT_EST), index=False)
+    pd.DataFrame(es_rows).to_csv(os.path.join(data_dir, OUT_ES), index=False)
+    shutil.rmtree(os.path.join(data_dir, HD_DIR), ignore_errors=True)
+    shutil.copytree(os.path.join(tmp, HD_DIR), os.path.join(data_dir, HD_DIR))
+    log(f"rewrote {OUT_EST}, {OUT_ES} and {HD_DIR}/ from {OUT_CELLS}")
+    return 0
+
+
 def build(data_dir, threshold, until):
     files = sorted(glob.glob(os.path.join(data_dir, ENRICHED_GLOB)))
     if not files:
@@ -386,6 +441,8 @@ def main(argv=None):
     ap.add_argument("--data-dir", default=os.getcwd())
     ap.add_argument("--build", action="store_true")
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--export-cells", action="store_true")
+    ap.add_argument("--from-cells", action="store_true")
     ap.add_argument("--threshold", type=int, default=4)
     ap.add_argument("--until", default="2024-12")
     a = ap.parse_args(argv)
@@ -394,6 +451,10 @@ def main(argv=None):
         return selftest(tempfile.mkdtemp())
     if a.build:
         build(a.data_dir, a.threshold, a.until); return 0
+    if a.export_cells:
+        return export_cells(a.data_dir, a.threshold, a.until)
+    if a.from_cells:
+        return from_cells(a.data_dir, a.threshold)
     ap.print_help(); return 0
 
 

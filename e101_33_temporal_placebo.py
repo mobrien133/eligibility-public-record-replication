@@ -20,7 +20,14 @@ LOCKED DESIGN DECISIONS (fixed before any estimate)
      occurs at any date. Dates whose span contains another agency action of the ledger
      are flagged, not dropped.
   5. For each set: the actual estimate, the placebo estimates, and the share of placebo
-     dates whose |estimate| is at least |actual|, with (1 + count) / (1 + dates).
+     dates whose |estimate| is at least |actual|, with (1 + count) / (1 + dates). Both
+     are in log points (the Poisson coefficient), not in percent.
+  8. Added 2026-12-17 (outside review R3): the court decisions of the ledger in the panel
+     years are flagged too (column court_in_span), and the summary reports two screens,
+     spans clear of agency actions (the screen first reported, 48 dates) and spans clear
+     of every action in the ledger, courts included. Estimates are unchanged. The
+     overlapping rolling dates give an empirical exceedance fraction, not a calibrated
+     p-value.
   6. GATE: at T = January 2019 the script must reproduce e101_25's actual M1 and M2
      estimates (e101_check3/ri_monthly_summary.txt) to 0.05 points.
   7. Writes e101_check3/temporal_placebo.csv and temporal_placebo_summary.txt.
@@ -42,6 +49,8 @@ FES = {"M1": "subclass + mi", "M2": "subclass + mi + fy_arm"}
 OTHER = {"2014-06": "June 2014 instructions", "2014-12": "2014 Interim Guidance", "2015-07": "July 2015 update",
          "2016-05": "Enfish memorandum", "2016-11": "November 2016 memorandum", "2018-04": "Berkheimer Memorandum",
          "2019-10": "October 2019 update"}
+COURTS = {"2012-03": "Mayo", "2013-06": "Myriad", "2014-06": "Alice", "2016-05": "Enfish", "2016-09": "McRO",
+          "2018-02": "Berkheimer and Aatrix", "2020-07": "American Axle (modified opinion)"}
 mi = lambda y, m: y * 12 + (m - 1)
 lab = lambda k: "%d-%02d" % (k // 12, k % 12 + 1)
 
@@ -88,7 +97,8 @@ def main():
     for T in sorted(set(annual) | set(rolling)):
         d = cells(cp, sw_set, T)
         flag = [v for k, v in OTHER.items() if T - 4 <= mi(int(k[:4]), int(k[5:])) <= T + 4]
-        r = {"date": lab(T), "annual": T in annual, "other_action_in_span": "; ".join(flag)}
+        cflag = [v for k, v in COURTS.items() if T - 4 <= mi(int(k[:4]), int(k[5:])) <= T + 4]
+        r = {"date": lab(T), "annual": T in annual, "other_action_in_span": "; ".join(flag), "court_in_span": "; ".join(cflag)}
         for sp in FES:
             for e in ("large", "small"):
                 try:
@@ -101,7 +111,8 @@ def main():
     df = pd.DataFrame(rows); df.to_csv(os.path.join(OUT, "temporal_placebo.csv"), index=False)
     pc = lambda b: 100 * (np.exp(b) - 1)
     for name, sel in (("annual (January of 2013-2018, 2020, 2021)", df.annual), ("rolling (every month, spans clear of Jan 2019)", df.date.notna()),
-                      ("rolling, spans clear of every ledger action", df.other_action_in_span == "")):
+                      ("rolling, spans clear of agency actions", df.other_action_in_span == ""),
+                      ("rolling, spans clear of every ledger action", (df.other_action_in_span == "") & (df.court_in_span == ""))):
         say(); say(name + ": %d dates" % int(sel.sum()))
         for sp in FES:
             for e in ("large", "small"):
