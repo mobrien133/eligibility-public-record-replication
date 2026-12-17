@@ -1,0 +1,45 @@
+pyfixest 0.60.0, pandas 2.2.3
+[06:28:12] gate Myriad large: |coef - record| 1.7e-16
+[06:28:12] gate Myriad small: |coef - record| 8.3e-17
+[06:28:12] gate Myriad path vs recorded export: max |diff| 2.6e-16
+[06:28:13] Myriad complete window: 5 leads, 4 post; leads jointly zero p = 1.26e-05; post mean -8.5%
+[06:28:13] gate June 2014 instructions large: |coef - record| 1.4e-17
+[06:28:13] gate June 2014 instructions small: |coef - record| 4.2e-17
+[06:28:13] June 2014 instructions complete window: 9 leads, 2 post; leads jointly zero p = 4.70e-22; post mean -6.0%
+[06:28:13] gate Enfish large: |coef - record| 1.8e-16
+[06:28:13] gate Enfish small: |coef - record| 1.2e-16
+[06:28:14] Enfish complete window: 17 leads, 5 post; leads jointly zero p = 7.15e-31; post mean +1.8%
+[06:28:14] gate Berkheimer decision and Memorandum large: |coef - record| 0.0e+00
+[06:28:14] gate Berkheimer decision and Memorandum small: |coef - record| 1.2e-16
+[06:28:15] Berkheimer decision and Memorandum complete window: 24 leads, 4 post; leads jointly zero p = 3.74e-57; post mean -0.9%
+[06:28:15] gate American Axle large: |coef - record| 1.7e-16
+[06:28:15] gate American Axle small: |coef - record| 2.8e-17
+[06:28:15] American Axle complete window: 6 leads, 5 post; leads jointly zero p = 1.01e-04; post mean -4.7%
+[06:28:15] GATE PASS (examiner)
+[06:28:16] gate filing large: |coef - record| 2.8e-17
+[06:28:16] gate filing small: |coef - record| 1.4e-17
+[06:28:16] GATE PASS (filing)
+[06:28:17]   examiner Myriad                               paper (-8 to +4)               large  -14.3% [-19.4, -8.8]
+[06:28:17]   examiner Myriad                               paper (-8 to +4)               small  -16.4% [-22.3, -9.9]
+[06:28:17]   examiner Myriad                               complete (2012Q1 to 2014Q1)    large  -11.6% [-16.2, -6.8]
+[06:28:17]   examiner Myriad                               complete (2012Q1 to 2014Q1)    small  -12.9% [-18.8, -6.6]
+[06:28:17]   examiner June 2014 instructions               paper (-8 to +4)               large  -11.6% [-16.8, -6.1]
+[06:28:17]   examiner June 2014 instructions               paper (-8 to +4)               small   -6.9% [-13.2, -0.1]
+[06:28:17]   examiner June 2014 instructions               complete (2012Q1 to 2014Q3)    large  -14.0% [-18.9, -8.7]
+[06:28:17]   examiner June 2014 instructions               complete (2012Q1 to 2014Q3)    small  -11.5% [-18.6, -3.8]
+[06:28:17]   examiner Enfish                               paper (-8 to +4)               large   +0.7% [-2.2, +3.7]
+[06:28:17]   examiner Enfish                               paper (-8 to +4)               small  +10.9% [+6.0, +16.1]
+[06:28:17]   examiner Enfish                               complete (2012Q1 to 2017Q2)    large   -4.9% [-9.2, -0.4]
+[06:28:17]   examiner Enfish                               complete (2012Q1 to 2017Q2)    small   +7.9% [+3.4, +12.7]
+[06:28:17]   examiner Berkheimer decision and Memorandum   paper (-8 to +4)               large   +7.4% [+5.1, +9.7]
+[06:28:17]   examiner Berkheimer decision and Memorandum   paper (-8 to +4)               small   +9.6% [+7.1, +12.2]
+[06:28:17]   examiner Berkheimer decision and Memorandum   complete (2012Q1 to 2018Q4)    large  +10.0% [+6.0, +14.1]
+[06:28:17]   examiner Berkheimer decision and Memorandum   complete (2012Q1 to 2018Q4)    small  +22.9% [+17.6, +28.4]
+[06:28:17]   examiner American Axle                        paper (-8 to +4)               large  -13.7% [-18.1, -9.1]
+[06:28:17]   examiner American Axle                        paper (-8 to +4)               small   -7.2% [-9.4, -5.0]
+[06:28:17]   examiner American Axle                        complete (2019Q1 to 2021Q3)    large   -6.1% [-10.9, -1.0]
+[06:28:17]   examiner American Axle                        complete (2019Q1 to 2021Q3)    small   +1.1% [-1.7, +4.0]
+[06:28:17]   filing   2019 PEG                             paper (-8 to +4)               large  +11.6% [+2.7, +21.3]
+[06:28:17]   filing   2019 PEG                             paper (-8 to +4)               small  +11.8% [+0.2, +24.7]
+[06:28:17]   filing   2019 PEG                             full (2012Q1 to 2020Q1)        large  +11.3% [-4.9, +30.4]
+[06:28:17]   filing   2019 PEG                             full (2012Q1 to 2020Q1)        small  +17.2% [-3.1, +41.7]

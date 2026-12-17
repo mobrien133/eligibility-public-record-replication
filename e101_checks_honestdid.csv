@@ -1,0 +1,6 @@
+"tag","att_pct","status","breakdown","lo_excludes","hi_admits","lb_pct_M1","ub_pct_M1","excludes_zero_M1","open_at_edge","evals"
+"peg_from_2017Q1",-23.6,"value",1.06,1.0469,1.0547,-43.1,-1.4,TRUE,FALSE,12
+"berkheimer_memo",-4.1,"value",0.16,0.1484,0.1562,-20,14.1,FALSE,FALSE,9
+"berkheimer_decision_and_memo",-0.9,"NA",NA,NA,NA,-21.2,23,FALSE,FALSE,2
+"peg_from_2014Q3",-23.5,"value",1.04,1.0234,1.0312,-43.3,-0.8,TRUE,FALSE,12
+"peg_full_2012",-23.5,"value",0.79,0.7734,0.7812,-45.3,6.9,FALSE,FALSE,10

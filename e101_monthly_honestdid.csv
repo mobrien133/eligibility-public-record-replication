@@ -1,0 +1,3 @@
+"tag","att_pct","status","breakdown","lo_excludes","hi_admits","lb_pct_M1","ub_pct_M1","excludes_zero_M1","open_at_edge","evals"
+"monthly_m1_febmay",-23.4,"value",0.48,0.4688,0.4766,-56.1,29.8,FALSE,FALSE,9
+"monthly_m2_febmay",-19.4,"value",0.43,0.4141,0.4219,-50.4,28.3,FALSE,FALSE,9

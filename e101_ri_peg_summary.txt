@@ -1,0 +1,9 @@
+e101_10 randomization inference, 2019 Revised PEG, software Section 101 rate
+actual large coef -0.2556  (-22.6%)
+actual small coef -0.2865  (-24.9%)
+pre-period first actions per subclass: software median 23881; all controls median 589; largest-100 controls median 6239
+
+all_controls  large draws 2000  failed 0  placebo 2.5%..97.5%: -31.8% .. +47.5%  largest |placebo| 126.9%  draws >= |actual|: 366  p = 0.1834
+all_controls  small draws 2000  failed 0  placebo 2.5%..97.5%: -34.0% .. +49.1%  largest |placebo| 3192688.8%  draws >= |actual|: 289  p = 0.1449
+largest_100   large draws 2000  failed 0  placebo 2.5%..97.5%: -18.9% .. +26.4%  largest |placebo| 36.7%  draws >= |actual|: 29  p = 0.0150
+largest_100   small draws 2000  failed 0  placebo 2.5%..97.5%: -22.2% .. +26.3%  largest |placebo| 46.7%  draws >= |actual|: 28  p = 0.0145

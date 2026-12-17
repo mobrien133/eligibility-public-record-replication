@@ -1,0 +1,17 @@
+chart cases: 145; undated: 1; decided before 2019-01-07: 115; on or after: 29
+  undated cases are kept in the frozen taxonomy only if listed here: none are kept
+rebuilt taxonomy reproduces e101_affected_cpc.json
+  software         record ['G06F', 'G06K', 'G06N', 'G06T', 'H04L', 'H04M', 'H04W']
+  business_method  record ['G06Q']
+  life_science     record ['A61K', 'C07K', 'C12Q', 'G01N']
+                   FROZEN ['C07K', 'C12Q', 'G01N']
+  other_affected   record ['A61B', 'A63F', 'B60L', 'G01S', 'G07B', 'G07F', 'G10L']
+                   FROZEN ['A61K', 'A63F', 'G01S', 'G07B', 'G07F', 'G10L']
+control subclasses that appear in at least one chart decision (below the 3-patent threshold): 19
+  A45D B29C B60K C05F C06Q C07D C11C C12N D21F E21B F16F G01J G01P G07C G09B G09F H01Q H04N H05K
+
+2019 Revised PEG, software s.101 rate, percent change [95% CI]:
+  baseline        treated 7, control 649:  large -22.6% [-27.5, -17.3]   small -24.9% [-29.8, -19.7]
+  frozen          treated 7, control 651:  large -22.4% [-27.2, -17.3]   small -24.5% [-29.3, -19.4]
+  strict_control  treated 7, control 631:  large -23.8% [-28.4, -18.9]   small -26.2% [-30.9, -21.0]
+  frozen_strict   treated 7, control 634:  large -23.8% [-28.4, -19.0]   small -26.2% [-30.9, -21.1]

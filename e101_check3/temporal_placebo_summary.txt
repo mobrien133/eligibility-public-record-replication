@@ -1,0 +1,30 @@
+GATE PASS: January 2019 reproduces e101_25's actual estimates
+  0.3 s per date measured; 103 dates
+
+annual (January of 2013-2018, 2020, 2021): 8 dates
+  M1 large actual -25.0%  placebo min -7.1% max +4.4%  largest |placebo| 7.1%  dates with |placebo| >= |actual| 0 of 8  p = 0.111
+  M1 small actual -28.4%  placebo min -8.7% max +8.6%  largest |placebo| 8.7%  dates with |placebo| >= |actual| 0 of 8  p = 0.111
+  M2 large actual -17.7%  placebo min -2.4% max +13.4%  largest |placebo| 13.4%  dates with |placebo| >= |actual| 0 of 8  p = 0.111
+  M2 small actual -20.8%  placebo min -5.6% max +17.5%  largest |placebo| 17.5%  dates with |placebo| >= |actual| 0 of 8  p = 0.111
+
+rolling (every month, spans clear of Jan 2019): 103 dates
+  M1 large actual -25.0%  placebo min -10.2% max +11.1%  largest |placebo| 11.1%  dates with |placebo| >= |actual| 0 of 103  p = 0.010
+  M1 small actual -28.4%  placebo min -15.7% max +11.4%  largest |placebo| 15.7%  dates with |placebo| >= |actual| 0 of 103  p = 0.010
+  M2 large actual -17.7%  placebo min -5.0% max +17.6%  largest |placebo| 17.6%  dates with |placebo| >= |actual| 0 of 103  p = 0.010
+  M2 small actual -20.8%  placebo min -12.5% max +26.8%  largest |placebo| 26.8%  dates with |placebo| >= |actual| 1 of 103  p = 0.019
+
+rolling, spans clear of every ledger action: 48 dates
+  M1 large actual -25.0%  placebo min -10.2% max +11.1%  largest |placebo| 11.1%  dates with |placebo| >= |actual| 0 of 48  p = 0.020
+  M1 small actual -28.4%  placebo min -10.6% max +11.3%  largest |placebo| 11.3%  dates with |placebo| >= |actual| 0 of 48  p = 0.020
+  M2 large actual -17.7%  placebo min -3.8% max +17.6%  largest |placebo| 17.6%  dates with |placebo| >= |actual| 0 of 48  p = 0.020
+  M2 small actual -20.8%  placebo min -7.2% max +23.1%  largest |placebo| 23.1%  dates with |placebo| >= |actual| 0 of 48  p = 0.020
+
+annual dates, percent:
+  2013-01  M1 -7.1 / -4.8   M2 -2.4 / +1.9  
+  2014-01  M1 -4.9 / -8.7   M2 -2.2 / -5.6  
+  2015-01  M1 +2.9 / +4.8   M2 +6.4 / +7.5  2014 Interim Guidance
+  2016-01  M1 -2.8 / +8.6   M2 +0.7 / +14.0  Enfish memorandum
+  2017-01  M1 +4.2 / +8.5   M2 +7.8 / +15.5  November 2016 memorandum
+  2018-01  M1 +0.1 / -0.4   M2 +5.5 / +4.7  Berkheimer Memorandum
+  2020-01  M1 +3.0 / +3.9   M2 +13.4 / +17.5  October 2019 update
+  2021-01  M1 +4.4 / +2.0   M2 +9.6 / +5.5  

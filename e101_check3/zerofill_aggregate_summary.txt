@@ -1,0 +1,6 @@
+e101_40 zero-filled aggregate filing estimates
+absent cells: 58871 (business_method 4, control 58807, life_science 8, other_affected 26, software 26)
+absent software cells by quarter index: [8104, 8105]
+estimates compared: 132
+largest change: 0.13 percentage points
+intervals that change sign status: 1

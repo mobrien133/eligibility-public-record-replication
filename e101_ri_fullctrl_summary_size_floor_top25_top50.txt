@@ -1,0 +1,10 @@
+pool size_floor   29 subclasses eligible to be pseudo-treated; comparison group: all other controls
+pool top25        25 subclasses eligible to be pseudo-treated; comparison group: all other controls
+pool top50        50 subclasses eligible to be pseudo-treated; comparison group: all other controls
+
+size_floor large draws 2000 failed 0  placebo 2.5%..97.5%: -20.2% .. +25.0%  exceed 24  p = 0.0125
+size_floor small draws 2000 failed 0  placebo 2.5%..97.5%: -24.7% .. +17.1%  exceed 49  p = 0.0250
+top25      large draws 2000 failed 0  placebo 2.5%..97.5%: -20.1% .. +24.1%  exceed 19  p = 0.0100
+top25      small draws 2000 failed 0  placebo 2.5%..97.5%: -24.4% .. +15.5%  exceed 38  p = 0.0195
+top50      large draws 2000 failed 0  placebo 2.5%..97.5%: -20.2% .. +25.3%  exceed 22  p = 0.0115
+top50      small draws 2000 failed 0  placebo 2.5%..97.5%: -24.6% .. +18.2%  exceed 46  p = 0.0235

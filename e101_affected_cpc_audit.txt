@@ -1,0 +1,67 @@
+# affected-CPC audit  2026-07-04 02:18
+# cases parsed: 145   threshold: >= 3 distinct patents
+
+== ABSTRACT IDEA subclasses (-> software/business/other) ==
+   G06Q  patents=78  e.g. Alice Corp. Pty. Ltd. v. CLS Bank Int’l; In re Greenstein
+(Greenstein III); Solutran, Inc. v. Elavon, Inc.
+   G06F  patents=65  e.g. Bridge & Post, Inc. v. Verizon Communications; Uniloc USA, Inc. v. ADP, LLC; Prism Techs. v. Sprint Spectrum L.P.
+   H04L  patents=25  e.g. Uniloc USA, Inc. v. ADP, LLC; SRI Int'l Inc. v. Cisco Systems Inc.; Glasswall Solutions Ltd. v. Clearswift Ltd.
+   G06K  patents=13  e.g. Automated Tracking Solutions, LLC v. The Coca-Cola Co.; Smartflash, LLC v. Apple Inc.; DataTreasury Corp. v. Fidelity National Information Services
+   H04W  patents=9   e.g. Cellspin Soft, Inc. v. Fitbit, Inc.; Maxon LLC v. Funai Corp.; Affinity Labs of Texas, LLC v. DirectTV, LLC
+   G07B  patents=7   e.g. Secured Mail Solutions LLC v. Universal Wilde, Inc.
+   G10L  patents=7   e.g. West View Research LLC v. Audi AG
+   C07K  patents=6   e.g. Univ. of Utah Research Found. v. Ambry Genetics Corp. 
+
+Also known as In re BRCA1– and BRCA2–Based Hereditary Cancer Test Patent Litigation; Association for Molecular Pathology v. USPTO
+
+(“Myriad CAFC”)
+   G07F  patents=6   e.g. Smart Systems Innovations, LLC v. Chicago Transit Authority; Planet Bingo, LLC v VKGS LLC
+   H04M  patents=6   e.g. Reese v. Sprint Nextel Corp.; Amdocs (Israel) Ltd. v. Openet Telecom, Inc.; TLI Communications LLC v. AV Automotive LLC
+   G06T  patents=5   e.g. In re Gitlin; Coffelt v. Nvidia Corp.; Digitech Image Techs., LLC v Electronics for Imaging, Inc.
+   A61B  patents=4   e.g. In re Baronov; University of Florida Research Foundation v. General Electric Co.; In re Abele
+   B60L  patents=4   e.g. ChargePoint Inc. v. Semaconnect, Inc.
+   A61K  patents=3   e.g. Classen Immunotherapies Inc. v. Biogen IDEC
+   A63F  patents=3   e.g. In re Marco Guldenaar Holding B.V.; In re Smith 
+(also known as In re Trading Tech. Int'l); In re Webb
+   G01S  patents=3   e.g. Burnett v. Panasonic; SiRF Tech. Inc. v. Int’l Trade Commission
+ x G07C  patents=2   e.g. The Chamberlain Group, Inc. v. Techtronic Industries Co.; Voter Verified, Inc. v. Election Systems & Software LLC
+ x H04N  patents=2   e.g. VOIT Tech. v. Del-Ton, Inc.; Personalized Media Communications LLC v. Amazon.com LLC
+ x A45D  patents=1   e.g. In re Brown
+ x B29C  patents=1   e.g. Diamond v. Diehr
+ x B60K  patents=1   e.g. Vehicle Intelligence & Safety LLC v. Mercedes-Benz USA, LLC
+ x C06Q  patents=1   e.g. Shortridge v. Foundation Const. Payroll Service, LLC
+ x E21B  patents=1   e.g. TDE Petroleum Data Solutions v. AKM Enterprise
+ x G01N  patents=1   e.g. PerkinElmer Inc. v Intema Ltd.
+ x G01P  patents=1   e.g. Thales Visionix Inc. v. U.S.
+ x G09B  patents=1   e.g. In re Alsabah
+ x G09F  patents=1   e.g. Interval Licensing LLC v. AOL, Inc.
+ x H01Q  patents=1   e.g. Mackay Radio
+ x H05K  patents=1   e.g. Intellectual Ventures I LLC, v. Symantec Corp.
+
+== LIFE SCIENCE subclasses (law of nature + product of nature) ==
+   A61K  patents=14  e.g. Endo Pharmaceuticals v. Teva Pharmaceuticals; Natural Alternatives Int'l v. Creative Compounds LLC; Athena Diagnostics, Inc. v. Mayo Collaborative Services
+   C12Q  patents=7   e.g. Cleveland Clinic Foundation v. True Health Diagnostics, LLC; Genetic Tech. Ltd. v. Merial LLC; Genetic Veterinary Sciences, Inc. v. Laboklin GmbH & Co.
+   G01N  patents=5   e.g. Mayo Collaborative Svcs. v. Prometheus Labs.; Cleveland Clinic Foundation v. True Health Diagnostics, LLC II; PerkinElmer Inc. v Intema Ltd.
+   C07K  patents=4   e.g. Association for Molecular Pathology v. Myriad Genetics, Inc.; Univ. of Utah Research Found. v. Ambry Genetics Corp. 
+
+Also known as In re BRCA1– and BRCA2–Based Hereditary Cancer Test Patent Litigation
+ x G01J  patents=2   e.g. Exergen Corp. v. Kaz USA, Inc.
+ x C05F  patents=1   e.g. Funk Brothers Seed Co. v. Kalo Inoculant Co.
+ x C07D  patents=1   e.g. Vanda Pharmaceuticals Inc. v. West-Ward Phamaceuticals Int'l  Ltd.
+ x C11C  patents=1   e.g. Tilghman v. Proctor
+ x C12N  patents=1   e.g. Diamond v. Chakrabarty
+ x D21F  patents=1   e.g. Eibel Process Co. v. Minnesota & Ontario Paper Co.
+ x F16F  patents=1   e.g. American Axle & Manufacturing, Inc. v. Neapco Holdings LLC
+
+== CONFLICTS (subclass affected under both doctrines) ==
+  A61K  abstract=3 life=14 -> majority: life_science
+  C07K  abstract=6 life=4 -> majority: abstract
+
+== CHOSEN SETS (threshold applied) ==
+  software (7): ['G06F', 'G06K', 'G06N', 'G06T', 'H04L', 'H04M', 'H04W']
+  business_method (1): ['G06Q']
+  other_affected (7): ['A61B', 'A63F', 'B60L', 'G01S', 'G07B', 'G07F', 'G10L']
+  life_science (4): ['A61K', 'C07K', 'C12Q', 'G01N']
+
+== SOFTWARE_CPC basket: ['G06F', 'G06J', 'G06K', 'G06N', 'G06T', 'G06V', 'G16H', 'H04L', 'H04M', 'H04N', 'H04W']
+== BUSINESS_CPC basket: ['G06Q']

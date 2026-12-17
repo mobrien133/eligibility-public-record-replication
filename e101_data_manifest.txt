@@ -1,0 +1,80 @@
+e101_38_data_manifest.py  written 2026-12-16T23:33:31
+
+INPUT FILES (group; name; bytes; modified; SHA-256)
+  decisions chart (OPLA); ieg_sme_crt_decisions.xlsx; 56359; 2026-07-04; 3e878329a95ecd50b7ffdc15f212278b2c90209cb0edd2515bd6fd1dc8b5379b
+  application spine; e2_apps_fw_2001.csv; 18687368; 2026-06-30; 6041811b972c46d54f4806d98ccbed52c31ae31d3b282de0a2e579b387a47e44
+  application spine; e2_apps_fw_2002.csv; 20013545; 2026-06-30; f7431b49a923ce726f4ba975c2042814aaf719ad9a4e4d647d34229278ab5c22
+  application spine; e2_apps_fw_2003.csv; 20513516; 2026-06-30; 6dcd752ca110396fa1d7702989b3cd003eb09aa62f72d54f2bb2ba4cbb9a1524
+  application spine; e2_apps_fw_2004.csv; 23082266; 2026-06-30; f009ddbd4db5f87df786c223a9ddb0c85b01e98c4cd63bbeb88d46d3ed914c66
+  application spine; e2_apps_fw_2005.csv; 24562291; 2026-06-30; 5ab615b8069f7ff7a0c95b219de41907ac13002413a087270416dbbac4586a6e
+  application spine; e2_apps_fw_2006.csv; 25842824; 2026-06-30; a862e304cab7cc794330f258d355d98944e24534ecf518441d18d1916a778250
+  application spine; e2_apps_fw_2007.csv; 26953539; 2026-06-30; fddc25d0e3f531b49e8373dbe130021b7b0b92739791d6a4109e4b180f57263f
+  application spine; e2_apps_fw_2008.csv; 26561394; 2026-06-30; 4a1331a8f7901b8bace4544bd720e126839113d7d001a1fa1578d9ff01c79cf3
+  application spine; e2_apps_fw_2009.csv; 24742293; 2026-06-30; 7a6022eac8be20c6ba2537aa5f5e37edeeb67c7e3e9760e77b6a2450dc2c7696
+  application spine; e2_apps_fw_2010.csv; 26008694; 2026-06-30; d949abdc0426389d2a958cfb304eb6284851cc73c21273d5b5d13e1cc40bfd23
+  application spine; e2_apps_fw_2011.csv; 27574628; 2026-06-30; 960ade8da1e1bb6b8d9a29bd15a61f3fe7b5c2d7874448d9ccee8b17de759077
+  application spine; e2_apps_fw_2012.csv; 29507434; 2026-06-30; 906e75d1f32f68c3028d8f21494b48ad67848f5b18aa9367691396bfa5511a4f
+  application spine; e2_apps_fw_2013.csv; 31795327; 2026-06-30; f5e2220e652a9cf53ebe62669d7387b8760b1e5187275632e7e6b2bf7ddd090d
+  application spine; e2_apps_fw_2014.csv; 32473503; 2026-06-30; 2480cbc99cb395eaa82ef0ca350b24ba19f1e8a57aa471259778ca3830a6e0b2
+  application spine; e2_apps_fw_2015.csv; 32452461; 2026-06-30; 5401ed3f9ef2f55e121d167dedb6ce232ececa46db84ff0fe174e6aa17304fb9
+  application spine; e2_apps_fw_2016.csv; 32674628; 2026-06-30; c65987b61a08d82067cb7f29aa60549d5bb617ddfa55f2dc968e7af792b0bb37
+  application spine; e2_apps_fw_2017.csv; 33619970; 2026-06-30; 1834b82c5396445d593a4e6fb627d23ca112a4d466cb2050c8046fbec9f42ca0
+  application spine; e2_apps_fw_2018.csv; 34113995; 2026-06-30; 6f8631d014d12e832caeb20de6e3ece83df2e187d970c357ebacc5553cb04efb
+  application spine; e2_apps_fw_2019.csv; 35694782; 2026-06-30; 2a609e0c7cdd77bb5d9a8237ff885ec554762a33ebf4366ba099546425022b01
+  application spine; e2_apps_fw_2020.csv; 35379513; 2026-06-30; dc873fe50e94ec822fc0bd8a7f4d2f11e3d3eca880e0692dd021936c498b0ea6
+  application spine; e2_apps_fw_2021.csv; 35834268; 2026-06-30; e2bc71befc70c5a1c29031d03c7a87209c2c1fb08752d995a5953b2feb676630
+  application spine; e2_apps_fw_2022.csv; 35524434; 2026-06-30; 05966917bc1395c1e853b5bfccf629ad20955f4d2bda5d06b46008766fb9e65f
+  application spine; e2_apps_fw_2023.csv; 34574932; 2026-06-30; d220dbabcb79ff752d5a7a6025199b3ea9010699fa301518f66d64e7d5c3ec9b
+  application spine; e2_apps_fw_2024.csv; 31714392; 2026-06-30; e10ff047d5fd08053cd72112fd725db1d9065715be1896a60e036b568373ad6d
+  application spine; e2_apps_fw_2025.csv; 17197698; 2026-06-30; e8745aa64b152cbf56dafa19651dfbad9efd3afb2e7d3ee6fb8cb54c3d7f06c4
+  application spine; e2_apps_fw_2026.csv; 379643; 2026-06-30; 9ce922c80a1b58a948ad294eb632f6e0e2b0134ffc11e87f249194138cd58a5d
+  Google Patents CPC export; bq-cpc-20260704.json; 1368176803; 2026-07-03; 66bc9dde6ee40e055c97f2d876c11a37f7750efebe02dd90a46a507685f6f976
+  Google Patents assignee export; bq-results-20260703-022612-1783045821564.json; 733707981; 2026-07-02; 6cde837cac7dfeebc0eb84491b52063b83ff3e6ee5b24b473b59c92ac335d748
+  Google Patents assignee export; bq-results-20260703-201119-1783109592499.json; 986055771; 2026-07-03; 3540d80419531e4b539405cf15f41d3decff22974650345b9642bc5061fc0536
+  enriched applications; e101_apps_enriched_2001.csv; 26744604; 2026-07-03; 671138d48b130729fbf05da0a335d314a802655052511a56c89a378b9782486f
+  enriched applications; e101_apps_enriched_2002.csv; 28466827; 2026-07-03; 26724fda221ccf33ed8ada21c3a4bd3ccd89383df8c606b5d0476c3ce7e2bc6f
+  enriched applications; e101_apps_enriched_2003.csv; 29116492; 2026-07-03; cb9a60863a7f8b51876f8c0e332bca5576bcb2e8feecbbd561cd2df43c27ed85
+  enriched applications; e101_apps_enriched_2004.csv; 32568549; 2026-07-03; 4a02ae6cd5295fb5656ffb781923f38aaadd1df9a393390284bce632531f73df
+  enriched applications; e101_apps_enriched_2005.csv; 43245340; 2026-07-03; 7a7eaa99bd8a7c2a21d63db4b1f6911ea8a72c1e8bced61c2cb27079f415ffab
+  enriched applications; e101_apps_enriched_2006.csv; 46214354; 2026-07-03; 2cdf14b59b9477272eb86c8b5c15f8bc38b1e96739c0cf674db196ec4dc4a741
+  enriched applications; e101_apps_enriched_2007.csv; 47590605; 2026-07-03; 988873702602d5639d79a8b5f23b5e5bb9fb5b40ae8106c6c571fb19a9327d23
+  enriched applications; e101_apps_enriched_2008.csv; 46205541; 2026-07-03; 0d119e6a03ca56776f2d533eaeefe1d97e852fd9d3d9bb64dade51e8cd92772f
+  enriched applications; e101_apps_enriched_2009.csv; 43011935; 2026-07-03; 86e5b31de377bbff4519f9b3ebbc80f483df301808b8fbf45f848f31e8ead6fb
+  enriched applications; e101_apps_enriched_2010.csv; 45337274; 2026-07-03; 3825e597ea8ee20a23c486a47800c82e1987e2910c64a6708754bf02f5ae820c
+  enriched applications; e101_apps_enriched_2011.csv; 50271741; 2026-07-03; 6b9e0845368643a9fa52f98dda18555bc86d1c506d9edb9b498c5bfc40b226de
+  enriched applications; e101_apps_enriched_2012.csv; 54483671; 2026-07-03; fc2dc177bbb6b9704bf1e57bec7d602e8eece1cc720dce3755d9d01205074e7f
+  enriched applications; e101_apps_enriched_2013.csv; 59974110; 2026-07-03; 92e02cbc85d1f432eb9b6abbc27d58f1383dd2e59934530d5d290dddb6a50407
+  enriched applications; e101_apps_enriched_2014.csv; 62102482; 2026-07-03; c1530c1218f8b6e3e40aba15486b2c81dbbf8695824d8f646413ccb8612454b7
+  enriched applications; e101_apps_enriched_2015.csv; 62667072; 2026-07-03; 998d00c1045cf40279459476d6388bce15dec0ce1ffad7feb9d801b257a00fca
+  enriched applications; e101_apps_enriched_2016.csv; 63612163; 2026-07-03; e9ef518278bdcbf6e86a544d6cb3685cf4de233970af4d7e987b89be36b6259c
+  enriched applications; e101_apps_enriched_2017.csv; 65741325; 2026-07-03; 53cde393dcacc550ea03eb51b3479acfa31d1ca96036b8289e2104d72e584cc7
+  enriched applications; e101_apps_enriched_2018.csv; 66856293; 2026-07-03; df2cac24fa554ba2d54a86de3075684a1e955f3ae6d6daff05283f7f4ff4273d
+  enriched applications; e101_apps_enriched_2019.csv; 70343621; 2026-07-03; bcecffc8e985a4d0e4b330ae5cac563ee91f0904a9683fd36d0a27b2832033a9
+  enriched applications; e101_apps_enriched_2020.csv; 69741867; 2026-07-03; 3b010ab6476beb93014180a8677d4cebe8ddbc79c055f0416bb0c873f6a4bd3a
+  enriched applications; e101_apps_enriched_2021.csv; 70914844; 2026-07-03; 19455b82f1c5a9f430060e4071481f725712aba4cc4e9362f55b3dade3875975
+  enriched applications; e101_apps_enriched_2022.csv; 70688512; 2026-07-03; 98bdad28a44cec9f2ec1800338ba525f21f88ba5d5af749f65d7d380e53f821e
+  enriched applications; e101_apps_enriched_2023.csv; 69625613; 2026-07-03; 07f1f64878ac6eb47a684c9654032b72cd9468e0f4f8d7b1405496909f452058
+  enriched applications; e101_apps_enriched_2024.csv; 64441103; 2026-07-03; c7f5968206ce3b4d3835f0236015b6239a761e53274fc128e4701b88028a118b
+  enriched applications; e101_apps_enriched_2025.csv; 33600789; 2026-07-03; 4c51d82d25710929ab3ce5906b492faf01b07b63a8e799e76bdc207c7697b7b9
+  enriched applications; e101_apps_enriched_2026.csv; 494745; 2026-07-03; 9ed502d75e54fd63d23cd32b9f7b41104c9e9458b19f432f1efdf24aa8912c6e
+  PatEx transactions; transactions-005.csv; 13147205996; 2026-06-10; 81dee5cb0aaff0ae872203c281fcad7807ca1d11876c798efbceb3e3dd571318
+  office-action extract; oa_allrej_2007_2025.csv; 561732216; 2025-08-31; 7de193935b42b697d0099e59c0a9c39123a420d57140cdc4bb1891bddd38cb50
+
+GATE
+  decisions chart (OPLA): 1 file(s), 1 expected: PASS
+  application spine: 26 file(s), 26 expected: PASS
+  Google Patents CPC export: 1 file(s): PASS
+  Google Patents assignee export: 2 file(s): PASS
+  enriched applications: 26 file(s), 26 expected: PASS
+  PatEx transactions: 1 file(s), 1 expected: PASS
+  office-action extract: PASS
+  overall: PASS
+
+SOFTWARE
+  python 3.13.3
+  numpy 2.2.5
+  pandas 2.2.3
+  pyfixest 0.50.1
+  openpyxl 3.1.5
+  matplotlib 3.10.6
+  R version 4.6.0 (2026-04-24 ucrt); HonestDiD 0.2.8

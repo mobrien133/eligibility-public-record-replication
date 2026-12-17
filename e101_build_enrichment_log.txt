@@ -1,0 +1,149 @@
+
+=== build 2026-07-03T11:54:20 years=2019..2019 cpc_keys=0 asg_keys=8,325,553 ===
+2019: rows=615,379 cpc_matched=0 (0.0%) software=0 assignee_matched=12,553 (2.0%) entity={'small': 191381, 'large': 423997, 'unknown': 1}
+
+=== build 2026-07-03T12:15:38 years=2019..2019 cpc_keys=0 asg_keys=8,205,059 ===
+2019: rows=615,379 cpc_matched=0 (0.0%) software=0 assignee_matched=475,553 (77.3%) entity={'small': 191381, 'large': 423997, 'unknown': 1}
+
+=== build 2026-07-03T13:12:44 years=2001..2026 cpc_keys=0 asg_keys=8,205,059 ===
+2001: rows=336,293 cpc_matched=0 (0.0%) software=0 assignee_matched=6,366 (1.9%) entity={'large': 266809, 'small': 69484}
+2002: rows=359,732 cpc_matched=0 (0.0%) software=0 assignee_matched=6,472 (1.8%) entity={'small': 103553, 'large': 256179}
+2003: rows=368,249 cpc_matched=0 (0.0%) software=0 assignee_matched=6,672 (1.8%) entity={'small': 106214, 'large': 262035}
+2004: rows=415,683 cpc_matched=0 (0.0%) software=0 assignee_matched=7,183 (1.7%) entity={'small': 111956, 'large': 303727}
+2005: rows=442,369 cpc_matched=0 (0.0%) software=0 assignee_matched=7,571 (1.7%) entity={'small': 118108, 'large': 324261}
+2006: rows=465,292 cpc_matched=0 (0.0%) software=0 assignee_matched=7,892 (1.7%) entity={'large': 343965, 'small': 121327}
+2007: rows=481,281 cpc_matched=0 (0.0%) software=0 assignee_matched=8,265 (1.7%) entity={'small': 124617, 'large': 356664}
+2008: rows=471,345 cpc_matched=0 (0.0%) software=0 assignee_matched=7,771 (1.6%) entity={'small': 120426, 'large': 350919}
+2009: rows=437,258 cpc_matched=0 (0.0%) software=0 assignee_matched=7,433 (1.7%) entity={'large': 320320, 'small': 116937, 'unknown': 1}
+2010: rows=458,848 cpc_matched=0 (0.0%) software=0 assignee_matched=10,176 (2.2%) entity={'large': 330682, 'small': 128166}
+2011: rows=485,831 cpc_matched=0 (0.0%) software=0 assignee_matched=351,055 (72.3%) entity={'large': 353292, 'small': 132539}
+2012: rows=518,293 cpc_matched=0 (0.0%) software=0 assignee_matched=392,430 (75.7%) entity={'large': 379512, 'small': 138781}
+2013: rows=558,072 cpc_matched=0 (0.0%) software=0 assignee_matched=416,130 (74.6%) entity={'large': 403063, 'small': 155005, 'unknown': 4}
+2014: rows=567,802 cpc_matched=0 (0.0%) software=0 assignee_matched=428,205 (75.4%) entity={'large': 394725, 'small': 173077}
+2015: rows=565,441 cpc_matched=0 (0.0%) software=0 assignee_matched=430,574 (76.1%) entity={'large': 392624, 'small': 172814, 'unknown': 3}
+2016: rows=567,413 cpc_matched=0 (0.0%) software=0 assignee_matched=433,481 (76.4%) entity={'large': 392967, 'small': 174442, 'unknown': 4}
+2017: rows=582,106 cpc_matched=0 (0.0%) software=0 assignee_matched=444,846 (76.4%) entity={'large': 401062, 'small': 181043, 'unknown': 1}
+2018: rows=590,118 cpc_matched=0 (0.0%) software=0 assignee_matched=449,883 (76.2%) entity={'large': 404219, 'small': 185897, 'unknown': 2}
+2019: rows=615,379 cpc_matched=0 (0.0%) software=0 assignee_matched=475,553 (77.3%) entity={'small': 191381, 'large': 423997, 'unknown': 1}
+2020: rows=610,078 cpc_matched=0 (0.0%) software=0 assignee_matched=466,793 (76.5%) entity={'small': 198118, 'large': 411959, 'unknown': 1}
+2021: rows=620,393 cpc_matched=0 (0.0%) software=0 assignee_matched=477,509 (77.0%) entity={'large': 414432, 'small': 205958, 'unknown': 3}
+2022: rows=621,149 cpc_matched=0 (0.0%) software=0 assignee_matched=481,339 (77.5%) entity={'large': 422126, 'small': 199023}
+2023: rows=620,163 cpc_matched=0 (0.0%) software=0 assignee_matched=481,281 (77.6%) entity={'unknown': 1, 'large': 419334, 'small': 200828}
+2024: rows=593,686 cpc_matched=0 (0.0%) software=0 assignee_matched=441,237 (74.3%) entity={'large': 399431, 'small': 194255}
+2025: rows=331,333 cpc_matched=0 (0.0%) software=0 assignee_matched=209,011 (63.1%) entity={'small': 98775, 'large': 232558}
+2026: rows=7,620 cpc_matched=0 (0.0%) software=0 assignee_matched=174 (2.3%) entity={'large': 5438, 'small': 2182}
+# diag-join year=2005
+spine rows (unique keys): 442,369
+spine raw app_num examples: ['11175914', '11182365', '11177999', '11183615', '11180244', '11184284', '11182746', '11185236', '11194206', '11185407']
+BQ records with filing year 2005: 322,098
+BQ appnum_digits length histogram: {5: 1, 6: 7, 7: 65214, 8: 256824, 12: 52}
+BQ raw appnum_digits examples: ['31544905', '12015405', '81731805', '58557905', '28213405', '63115205', '26232405', '11692005', '23700805', '12641105']
+match rate by transform (matched / n_bq):
+    current(_norm_appnum)       3,080  (1.0%)
+    asis_lstrip0                3,079  (1.0%)
+    drop_first4_any             3,080  (1.0%)
+    last8_lstrip0               3,080  (1.0%)
+    last7_lstrip0                   4  (0.0%)
+    last6_lstrip0                   0  (0.0%)
+# diag-join year=2005
+spine rows (unique keys): 442,369
+spine raw app_num examples: ['11175914', '11182365', '11177999', '11183615', '11180244', '11184284', '11182746', '11185236', '11194206', '11185407']
+BQ records with filing year 2005: 646,393
+BQ appnum_digits length histogram: {5: 2, 6: 14, 7: 133341, 8: 512933, 12: 103}
+BQ raw appnum_digits examples: ['31544905', '12015405', '81731805', '58557905', '28213405', '63115205', '26232405', '11692005', '23700805', '12641105']
+match rate by transform (matched / n_bq):
+    current(_norm_appnum)       6,224  (1.0%)
+    asis_lstrip0                6,222  (1.0%)
+    drop_first4_any             6,224  (1.0%)
+    last8_lstrip0               6,224  (1.0%)
+    last7_lstrip0                   8  (0.0%)
+    last6_lstrip0                   0  (0.0%)
+# diag-join year=2019
+spine rows (unique keys): 615,379
+spine raw app_num examples: ['62854800', '16320482', '62826679', '62908352', '16266547', '62839309', '62886530', '16458789', '62892872', 'PCTUS2019012274']
+BQ records with filing year 2019: 925,189
+BQ appnum_digits length histogram: {8: 2052, 12: 923137}
+BQ raw appnum_digits examples: ['201916401179', '201917285599', '201916718677', '201916702942', '201916704589', '201916389939', '201917611634', '201916362212', '201916272754', '201916977264']
+match rate by transform (matched / n_bq):
+    current(_norm_appnum)     718,985  (77.7%)
+    asis_lstrip0                2,051  (0.2%)
+    drop_first4_any           718,985  (77.7%)
+    last8_lstrip0             718,985  (77.7%)
+    last7_lstrip0                   0  (0.0%)
+    last6_lstrip0                   0  (0.0%)
+# diag-join year=2005
+spine rows: 442,369
+spine raw app_num examples: ['11175914', '11182365', '11177999', '11183615', '11180244', '11184284', '11182746', '11185236', '11194206', '11185407']
+BQ records with filing year 2005: 322,098
+BQ appnum_digits length histogram: {5: 1, 6: 7, 7: 65214, 8: 256824, 12: 52}
+BQ raw appnum_digits examples: ['31544905', '12015405', '81731805', '58557905', '28213405', '63115205', '26232405', '11692005', '23700805', '12641105']
+match rate by key definition (matched / n_bq):
+    series_serial       3,080  (1.0%)
+    year_serial       278,783  (86.6%)
+    date_serial       267,855  (83.2%)
+# diag-join year=2019
+spine rows: 615,379
+spine raw app_num examples: ['62854800', '16320482', '62826679', '62908352', '16266547', '62839309', '62886530', '16458789', '62892872', 'PCTUS2019012274']
+BQ records with filing year 2019: 480,877
+BQ appnum_digits length histogram: {8: 1872, 12: 479005}
+BQ raw appnum_digits examples: ['201916401179', '201917285599', '201916718677', '201916702942', '201916704589', '201916389939', '201917611634', '201916362212', '201916272754', '201916977264']
+match rate by key definition (matched / n_bq):
+    series_serial     377,747  (78.6%)
+    year_serial       445,068  (92.6%)
+    date_serial       372,064  (77.4%)
+
+=== build 2026-07-03T22:37:11 years=2001..2026 cpc_keys=14,212,377 asg_keys=8,316,057 ===
+2001: rows=336,293 cpc_matched=238,218 (70.8%) software=41,074 assignee_matched=0 (0.0%) entity={'large': 266809, 'small': 69484}
+2002: rows=359,732 cpc_matched=241,192 (67.0%) software=38,812 assignee_matched=0 (0.0%) entity={'small': 103553, 'large': 256179}
+2003: rows=368,249 cpc_matched=245,533 (66.7%) software=40,438 assignee_matched=0 (0.0%) entity={'small': 106214, 'large': 262035}
+2004: rows=415,683 cpc_matched=256,981 (61.8%) software=45,705 assignee_matched=0 (0.0%) entity={'small': 111956, 'large': 303727}
+2005: rows=442,369 cpc_matched=269,969 (61.0%) software=51,012 assignee_matched=267,927 (60.6%) entity={'small': 118108, 'large': 324261}
+2006: rows=465,292 cpc_matched=280,568 (60.3%) software=55,446 assignee_matched=300,655 (64.6%) entity={'large': 343965, 'small': 121327}
+2007: rows=481,281 cpc_matched=282,194 (58.6%) software=59,280 assignee_matched=298,060 (61.9%) entity={'small': 124617, 'large': 356664}
+2008: rows=471,345 cpc_matched=267,547 (56.8%) software=59,464 assignee_matched=282,761 (60.0%) entity={'small': 120426, 'large': 350919}
+2009: rows=437,258 cpc_matched=243,958 (55.8%) software=51,661 assignee_matched=261,830 (59.9%) entity={'large': 320320, 'small': 116937, 'unknown': 1}
+2010: rows=458,848 cpc_matched=255,105 (55.6%) software=55,487 assignee_matched=278,200 (60.6%) entity={'large': 330682, 'small': 128166}
+2011: rows=485,831 cpc_matched=274,578 (56.5%) software=63,374 assignee_matched=298,906 (61.5%) entity={'large': 353292, 'small': 132539}
+2012: rows=518,293 cpc_matched=295,889 (57.1%) software=77,954 assignee_matched=321,623 (62.1%) entity={'large': 379512, 'small': 138781}
+2013: rows=558,072 cpc_matched=312,585 (56.0%) software=87,033 assignee_matched=340,744 (61.1%) entity={'large': 403063, 'small': 155005, 'unknown': 4}
+2014: rows=567,802 cpc_matched=312,741 (55.1%) software=88,873 assignee_matched=341,050 (60.1%) entity={'large': 394725, 'small': 173077}
+2015: rows=565,441 cpc_matched=311,779 (55.1%) software=90,016 assignee_matched=341,606 (60.4%) entity={'large': 392624, 'small': 172814, 'unknown': 3}
+2016: rows=567,413 cpc_matched=312,001 (55.0%) software=90,943 assignee_matched=342,764 (60.4%) entity={'large': 392967, 'small': 174442, 'unknown': 4}
+2017: rows=582,106 cpc_matched=317,122 (54.5%) software=92,020 assignee_matched=349,522 (60.0%) entity={'large': 401062, 'small': 181043, 'unknown': 1}
+2018: rows=590,118 cpc_matched=317,956 (53.9%) software=92,656 assignee_matched=351,138 (59.5%) entity={'large': 404219, 'small': 185897, 'unknown': 2}
+2019: rows=615,379 cpc_matched=337,322 (54.8%) software=104,462 assignee_matched=372,055 (60.5%) entity={'small': 191381, 'large': 423997, 'unknown': 1}
+2020: rows=610,078 cpc_matched=327,895 (53.7%) software=101,551 assignee_matched=362,674 (59.4%) entity={'small': 198118, 'large': 411959, 'unknown': 1}
+2021: rows=620,393 cpc_matched=329,407 (53.1%) software=103,118 assignee_matched=367,357 (59.2%) entity={'large': 414432, 'small': 205958, 'unknown': 3}
+2022: rows=621,149 cpc_matched=332,764 (53.6%) software=99,568 assignee_matched=367,518 (59.2%) entity={'large': 422126, 'small': 199023}
+2023: rows=620,163 cpc_matched=333,663 (53.8%) software=95,973 assignee_matched=366,484 (59.1%) entity={'unknown': 1, 'large': 419334, 'small': 200828}
+2024: rows=593,686 cpc_matched=314,736 (53.0%) software=84,364 assignee_matched=342,027 (57.6%) entity={'large': 399431, 'small': 194255}
+2025: rows=331,333 cpc_matched=187,930 (56.7%) software=46,796 assignee_matched=189,537 (57.2%) entity={'small': 98775, 'large': 232558}
+2026: rows=7,620 cpc_matched=0 (0.0%) software=0 assignee_matched=0 (0.0%) entity={'large': 5438, 'small': 2182}
+
+=== build 2026-07-03T22:48:28 years=2001..2026 cpc_keys=20,123,619 asg_keys=14,666,057 ===
+2001: rows=336,293 cpc_matched=238,218 (70.8%) software=41,074 assignee_matched=0 (0.0%) entity={'large': 266809, 'small': 69484}
+2002: rows=359,732 cpc_matched=241,192 (67.0%) software=38,812 assignee_matched=0 (0.0%) entity={'small': 103553, 'large': 256179}
+2003: rows=368,249 cpc_matched=245,533 (66.7%) software=40,438 assignee_matched=0 (0.0%) entity={'small': 106214, 'large': 262035}
+2004: rows=415,683 cpc_matched=256,981 (61.8%) software=45,705 assignee_matched=0 (0.0%) entity={'small': 111956, 'large': 303727}
+2005: rows=442,369 cpc_matched=269,969 (61.0%) software=51,012 assignee_matched=267,927 (60.6%) entity={'small': 118108, 'large': 324261}
+2006: rows=465,292 cpc_matched=280,568 (60.3%) software=55,446 assignee_matched=300,655 (64.6%) entity={'large': 343965, 'small': 121327}
+2007: rows=481,281 cpc_matched=282,194 (58.6%) software=59,280 assignee_matched=298,060 (61.9%) entity={'small': 124617, 'large': 356664}
+2008: rows=471,345 cpc_matched=267,547 (56.8%) software=59,464 assignee_matched=282,761 (60.0%) entity={'small': 120426, 'large': 350919}
+2009: rows=437,258 cpc_matched=243,958 (55.8%) software=51,661 assignee_matched=261,830 (59.9%) entity={'large': 320320, 'small': 116937, 'unknown': 1}
+2010: rows=458,848 cpc_matched=256,238 (55.8%) software=55,624 assignee_matched=279,333 (60.9%) entity={'large': 330682, 'small': 128166}
+2011: rows=485,831 cpc_matched=332,770 (68.5%) software=69,790 assignee_matched=357,051 (73.5%) entity={'large': 353292, 'small': 132539}
+2012: rows=518,293 cpc_matched=365,153 (70.5%) software=85,857 assignee_matched=390,850 (75.4%) entity={'large': 379512, 'small': 138781}
+2013: rows=558,072 cpc_matched=386,987 (69.3%) software=97,147 assignee_matched=415,120 (74.4%) entity={'large': 403063, 'small': 155005, 'unknown': 4}
+2014: rows=567,802 cpc_matched=398,269 (70.1%) software=100,263 assignee_matched=426,566 (75.1%) entity={'large': 394725, 'small': 173077}
+2015: rows=565,441 cpc_matched=398,650 (70.5%) software=102,280 assignee_matched=428,461 (75.8%) entity={'large': 392624, 'small': 172814, 'unknown': 3}
+2016: rows=567,413 cpc_matched=399,746 (70.5%) software=103,424 assignee_matched=430,489 (75.9%) entity={'large': 392967, 'small': 174442, 'unknown': 4}
+2017: rows=582,106 cpc_matched=409,705 (70.4%) software=105,434 assignee_matched=442,102 (75.9%) entity={'large': 401062, 'small': 181043, 'unknown': 1}
+2018: rows=590,118 cpc_matched=413,721 (70.1%) software=106,146 assignee_matched=446,887 (75.7%) entity={'large': 404219, 'small': 185897, 'unknown': 2}
+2019: rows=615,379 cpc_matched=437,212 (71.0%) software=119,218 assignee_matched=471,944 (76.7%) entity={'small': 191381, 'large': 423997, 'unknown': 1}
+2020: rows=610,078 cpc_matched=429,385 (70.4%) software=117,480 assignee_matched=464,157 (76.1%) entity={'small': 198118, 'large': 411959, 'unknown': 1}
+2021: rows=620,393 cpc_matched=436,256 (70.3%) software=120,162 assignee_matched=474,205 (76.4%) entity={'large': 414432, 'small': 205958, 'unknown': 3}
+2022: rows=621,149 cpc_matched=442,561 (71.2%) software=117,059 assignee_matched=477,592 (76.9%) entity={'large': 422126, 'small': 199023}
+2023: rows=620,163 cpc_matched=443,631 (71.5%) software=113,574 assignee_matched=476,989 (76.9%) entity={'unknown': 1, 'large': 419334, 'small': 200828}
+2024: rows=593,686 cpc_matched=410,793 (69.2%) software=99,570 assignee_matched=438,055 (73.8%) entity={'large': 399431, 'small': 194255}
+2025: rows=331,333 cpc_matched=206,678 (62.4%) software=50,084 assignee_matched=207,420 (62.6%) entity={'small': 98775, 'large': 232558}
+2026: rows=7,620 cpc_matched=13 (0.2%) software=2 assignee_matched=12 (0.2%) entity={'large': 5438, 'small': 2182}

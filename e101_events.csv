@@ -1,0 +1,15 @@
+date,kind,label,predicted
+2010-06-28,court,Bilski v. Kappos,null
+2012-03-20,court,Mayo v. Prometheus,null
+2013-06-13,court,Myriad,null
+2014-06-19,court,Alice v. CLS Bank,null
+2014-12-16,guidance,2014 Interim Eligibility Guid.,tighten
+2015-07-30,guidance,July 2015 Update,minor
+2016-05-06,guidance,May 2016 Update,loosen_minor
+2016-05-12,court,Enfish,null
+2016-09-13,court,McRO,null
+2018-02-08,court,Berkheimer,null
+2019-01-07,guidance,2019 Revised PEG,loosen_major
+2019-10-17,guidance,October 2019 PEG Update,minor
+2020-07-31,court,American Axle,null
+2024-07-17,guidance,2024 AI Guidance Update,null

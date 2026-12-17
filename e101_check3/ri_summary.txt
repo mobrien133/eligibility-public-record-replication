@@ -1,0 +1,19 @@
+pool size_floor: 29 control subclasses eligible; comparison group: all other controls
+policy units: 7 software subclasses, one date (2019Q1)
+actual S1 large -0.2556 (-22.6%)
+actual S1 small -0.2865 (-24.9%)
+actual S2 large -0.2086 (-18.8%)
+actual S2 small -0.1566 (-14.5%)
+actual S3 large -0.1023 (-9.7%)
+actual S3 small -0.1198 (-11.3%)
+  S1: 0.15 s per draw measured; about 5 min for 2000 draws
+GATE PASS: S1 draws 0-49 equal the recorded e101_17 draws
+  S2: 0.21 s per draw measured; about 7 min for 2000 draws
+  S3: 0.80 s per draw measured; about 27 min for 2000 draws
+
+S1 large draws 2000 failed 0  placebo 2.5%..97.5%: -20.2% .. +25.0%  actual -22.6%  exceed 24  p = 0.0125
+S1 small draws 2000 failed 0  placebo 2.5%..97.5%: -24.7% .. +17.1%  actual -24.9%  exceed 49  p = 0.0250
+S2 large draws 2000 failed 0  placebo 2.5%..97.5%: -19.3% .. +16.4%  actual -18.8%  exceed 55  p = 0.0280
+S2 small draws 2000 failed 0  placebo 2.5%..97.5%: -18.1% .. +10.6%  actual -14.5%  exceed 153  p = 0.0770
+S3 large draws 2000 failed 0  placebo 2.5%..97.5%: -14.4% .. +13.6%  actual -9.7%  exceed 412  p = 0.2064
+S3 small draws 2000 failed 0  placebo 2.5%..97.5%: -19.8% .. +19.3%  actual -11.3%  exceed 569  p = 0.2849

@@ -1,0 +1,11 @@
+GATE PASS: size_floor pool of 29 control subclasses, as in e101_24
+actual M1 large -25.0% (clustered 95% CI -29.8 .. -19.9)
+actual M1 small -28.4% (clustered 95% CI -34.5 .. -21.8)
+actual M2 large -17.7% (clustered 95% CI -22.5 .. -12.7)
+actual M2 small -20.8% (clustered 95% CI -27.7 .. -13.2)
+  0.30 s per draw measured; about 10 min for 2000 draws
+
+M1 large draws 2000 failed 0  placebo 2.5%..97.5%: -20.1% .. +24.2%  actual -25.0%  exceed 3  p = 0.0020
+M1 small draws 2000 failed 0  placebo 2.5%..97.5%: -25.5% .. +24.3%  actual -28.4%  exceed 14  p = 0.0075
+M2 large draws 2000 failed 0  placebo 2.5%..97.5%: -16.2% .. +18.6%  actual -17.7%  exceed 55  p = 0.0280
+M2 small draws 2000 failed 0  placebo 2.5%..97.5%: -23.3% .. +20.6%  actual -20.8%  exceed 119  p = 0.0600

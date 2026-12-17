@@ -1,0 +1,15 @@
+pyfixest 0.60.0, pandas 2.2.3, numpy 2.2.5
+[08:34:39] gate large: coef -0.255631, |diff| 5.6e-17
+[08:34:39] gate small: coef -0.286504, |diff| 1.1e-16
+[08:34:39] gate path: max |diff| 6.1e-16
+[08:34:39] GATE PASS
+[08:34:39] levels.csv: 201 rows
+[08:34:40] full-window path: rel -28 to 4, 32 coefficients, 851 subclasses
+[08:34:40] exported peg_from_2014Q3: 22 coefficients
+[08:34:40] exported peg_from_2017Q1: 12 coefficients
+[08:34:41] B3 reproduces the record (paper's window)
+[08:34:41] Full window, leads jointly zero: Wald 375.66 on 27 leads, F = 13.91 (cluster count 851); p from chi2 = 4.41e-63
+[08:34:41] Leads -8 to -2 on the full-window path: Wald 86.17 on 7, p = 7.55e-16
+[08:34:41] Paper's 8-quarter path, leads jointly zero: Wald 89.54 on 7, p = 1.54e-16
+[08:34:41] berkheimer_memo: leads jointly zero, Wald 91.84 on 7, p = 5.17e-17
+[08:34:41] berkheimer_decision_and_memo: leads jointly zero, Wald 80.17 on 7, p = 1.27e-14

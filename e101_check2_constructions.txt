@@ -1,0 +1,18 @@
+16 constructions
+loo_none             paper-window gate |diff| 8.9e-16; full window 27 leads, post mean -23.5% (paper window -23.6%)
+loo_G06F             paper-window gate |diff| 1.2e-15; full window 27 leads, post mean -23.0% (paper window -23.2%)
+loo_G06K             paper-window gate |diff| 2.8e-15; full window 27 leads, post mean -24.1% (paper window -24.2%)
+loo_G06N             paper-window gate |diff| 2.8e-16; full window 27 leads, post mean -22.8% (paper window -22.8%)
+loo_G06T             paper-window gate |diff| 4.2e-16; full window 27 leads, post mean -22.7% (paper window -22.9%)
+loo_H04L             paper-window gate |diff| 3.5e-15; full window 27 leads, post mean -23.5% (paper window -23.6%)
+loo_H04M             paper-window gate |diff| 1.0e-15; full window 27 leads, post mean -23.7% (paper window -23.8%)
+loo_H04W             paper-window gate |diff| 9.4e-16; full window 27 leads, post mean -24.3% (paper window -24.4%)
+fd_uncond            paper-window gate |diff| 1.2e-15; full window 27 leads, post mean -25.2% (paper window -25.3%)
+fd_allow             paper-window gate |diff| 9.2e-16; full window 27 leads, post mean +16.2% (paper window +16.4%)
+fd_cond              paper-window gate |diff| 1.8e-15; full window 27 leads, post mean -23.5% (paper window -23.6%)
+tax_frozen           paper-window gate |diff| 6.5e-16; full window 27 leads, post mean -22.9% (paper window -23.1%)
+tax_strict_control   paper-window gate |diff| 2.0e-15; full window 27 leads, post mean -24.5% (paper window -24.6%)
+tax_frozen_strict    paper-window gate |diff| 2.1e-15; full window 27 leads, post mean -24.5% (paper window -24.6%)
+primary_cpc          paper-window gate |diff| 8.3e-17; full window 27 leads, post mean -26.2% (paper window -26.5%)
+primary_strict       paper-window gate |diff| 8.3e-17; full window 27 leads, post mean -27.7% (paper window -27.9%)
+GATE PASS: every paper-window path equals its export on file

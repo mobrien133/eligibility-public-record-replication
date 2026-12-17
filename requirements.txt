@@ -1,0 +1,5 @@
+numpy
+pandas
+pyfixest==0.60.0
+openpyxl
+matplotlib

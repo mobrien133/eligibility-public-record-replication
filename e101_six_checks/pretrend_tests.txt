@@ -1,0 +1,5 @@
+Full window, leads jointly zero: Wald 375.66 on 27 leads, F = 13.91 (cluster count 851); p from chi2 = 4.41e-63
+Leads -8 to -2 on the full-window path: Wald 86.17 on 7, p = 7.55e-16
+Paper's 8-quarter path, leads jointly zero: Wald 89.54 on 7, p = 1.54e-16
+berkheimer_memo: leads jointly zero, Wald 91.84 on 7, p = 5.17e-17
+berkheimer_decision_and_memo: leads jointly zero, Wald 80.17 on 7, p = 1.27e-14

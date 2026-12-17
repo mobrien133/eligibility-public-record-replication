@@ -1,0 +1,17 @@
+"tag","att_pct","status","breakdown","lo_excludes","hi_admits","lb_pct_M1","ub_pct_M1","excludes_zero_M1","open_at_edge","evals"
+"loo_none",-23.5,"value",0.79,0.7734,0.7812,-45.3,6.9,FALSE,FALSE,10
+"fd_allow",16.2,"value",0.34,0.3281,0.3359,-24.4,78.1,FALSE,FALSE,9
+"fd_cond",-23.5,"value",0.87,0.8594,0.8672,-46.2,4.3,FALSE,FALSE,10
+"fd_uncond",-25.2,"value",0.9,0.8828,0.8906,-48.5,3.9,FALSE,FALSE,10
+"loo_G06F",-23,"value",0.65,0.6406,0.6484,-46.9,12.5,FALSE,FALSE,10
+"loo_G06K",-24.1,"value",0.79,0.7812,0.7891,-45.9,6.8,FALSE,FALSE,10
+"loo_G06N",-22.8,"value",0.76,0.75,0.7578,-44.5,7.5,FALSE,FALSE,10
+"loo_G06T",-22.7,"value",0.72,0.7109,0.7188,-45.6,9.1,FALSE,FALSE,10
+"loo_H04L",-23.5,"value",0.82,0.8047,0.8125,-46.7,5.3,FALSE,FALSE,10
+"loo_H04M",-23.7,"value",0.76,0.75,0.7578,-46,7.9,FALSE,FALSE,10
+"loo_H04W",-24.3,"value",0.87,0.8594,0.8672,-45.9,3.9,FALSE,FALSE,10
+"primary_cpc",-26.2,"value",0.87,0.8594,0.8672,-50.4,4.5,FALSE,FALSE,10
+"primary_strict",-27.7,"value",0.81,0.7969,0.8047,-52.3,7.9,FALSE,FALSE,10
+"tax_frozen",-22.9,"value",0.76,0.75,0.7578,-44.8,7.6,FALSE,FALSE,10
+"tax_frozen_strict",-24.5,"value",0.8,0.7891,0.7969,-46.5,6.8,FALSE,FALSE,10
+"tax_strict_control",-24.5,"value",0.8,0.7891,0.7969,-46.6,6.5,FALSE,FALSE,10

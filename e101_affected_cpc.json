@@ -1,0 +1,54 @@
+{
+  "source": "ieg_sme_crt_decisions.xlsx",
+  "generated": "2026-07-04T02:18:10",
+  "min_patents": 3,
+  "software": [
+    "G06F",
+    "G06K",
+    "G06N",
+    "G06T",
+    "H04L",
+    "H04M",
+    "H04W"
+  ],
+  "business_method": [
+    "G06Q"
+  ],
+  "life_science": [
+    "A61K",
+    "C07K",
+    "C12Q",
+    "G01N"
+  ],
+  "other_affected": [
+    "A61B",
+    "A63F",
+    "B60L",
+    "G01S",
+    "G07B",
+    "G07F",
+    "G10L"
+  ],
+  "all_affected_subclasses": [
+    "A61B",
+    "A61K",
+    "A63F",
+    "B60L",
+    "C07K",
+    "C12Q",
+    "G01N",
+    "G01S",
+    "G06F",
+    "G06K",
+    "G06N",
+    "G06Q",
+    "G06T",
+    "G07B",
+    "G07F",
+    "G10L",
+    "H04L",
+    "H04M",
+    "H04W"
+  ],
+  "note": "control_clean = every CPC subclass in the panel NOT in all_affected_subclasses; assigned by the panel builder."
+}

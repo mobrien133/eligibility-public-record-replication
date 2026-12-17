@@ -1,0 +1,10 @@
+pool top100      100 subclasses eligible to be pseudo-treated; comparison group: all other controls
+pool top200      200 subclasses eligible to be pseudo-treated; comparison group: all other controls
+pool top400      400 subclasses eligible to be pseudo-treated; comparison group: all other controls
+
+top100     large draws 2000 failed 0  placebo 2.5%..97.5%: -20.0% .. +23.6%  exceed 26  p = 0.0135
+top100     small draws 2000 failed 0  placebo 2.5%..97.5%: -23.7% .. +22.2%  exceed 41  p = 0.0210
+top200     large draws 2000 failed 0  placebo 2.5%..97.5%: -22.8% .. +26.5%  exceed 77  p = 0.0390
+top200     small draws 2000 failed 0  placebo 2.5%..97.5%: -25.4% .. +25.4%  exceed 60  p = 0.0305
+top400     large draws 2000 failed 0  placebo 2.5%..97.5%: -25.4% .. +30.8%  exceed 177  p = 0.0890
+top400     small draws 2000 failed 0  placebo 2.5%..97.5%: -27.9% .. +29.3%  exceed 97  p = 0.0490

@@ -1,0 +1,24 @@
+# enrichment probe  2026-07-03T22:35:03
+# data-dir: E:\storage\google drive\dissertation
+
+[spine] 26 yearly files: 2001..2026
+[spine] header: app_num,customer,ebd,filing_date,grant_date,status,entity,is_cont
+[spine] row1:   09848026,803,1999-06-15,2001-05-03,,161,large,1
+[spine] schema matches expected: True (got ['app_num', 'customer', 'ebd', 'filing_date', 'grant_date', 'status', 'entity', 'is_cont'])
+[CONFIRM-2] inspect entity values below; verify they are status-at-filing, not current status.
+
+[cpc] CPC pull candidates (bq-cpc-*.json): 1
+    - bq-cpc-20260704.json  (1368.2 MB)
+[cpc] first-record keys: ['appnum_digits', 'cpc_subclasses', 'filing_date']
+[cpc] expecting appnum_digits, filing_date, cpc_subclasses
+
+[assignee] BQ pull candidates (bq-results-*.json): 2
+    - bq-results-20260703-022612-1783045821564.json  (733.7 MB)
+    - bq-results-20260703-201119-1783109592499.json  (986.1 MB)
+[assignee] first-record keys: ['appnum_digits', 'filing_date', 'firm_id']
+[CONFIRM-1] candidate app-number key(s): ['appnum_digits']
+[CONFIRM-1] candidate disambiguated-id field(s): []
+[CONFIRM-1] candidate raw-name field(s): []
+[CONFIRM-1] -> if an id field exists, set ASSIGNEE_ID_FIELD (straight join). Else set ASSIGNEE_NAME_FIELD (name normalization). Set ASSIGNEE_KEY_FIELD to the app-number key.
+
+[next] resolve CONFIRM-1 and CONFIRM-2 in CONFIG, then run --selftest, then --build.
